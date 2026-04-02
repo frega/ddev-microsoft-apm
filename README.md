@@ -3,11 +3,11 @@
 [![last commit](https://img.shields.io/github/last-commit/frega/ddev-microsoft-apm)](https://github.com/frega/ddev-microsoft-apm/commits)
 [![release](https://img.shields.io/github/v/release/frega/ddev-microsoft-apm)](https://github.com/frega/ddev-microsoft-apm/releases/latest)
 
-# DDEV Microsoft Apm
+# DDEV Microsoft APM
 
 ## Overview
 
-This add-on integrates Microsoft Apm into your [DDEV](https://ddev.com/) project.
+This add-on installs [Microsoft APM](https://microsoft.github.io/apm/) into the DDEV web container, making the `apm` CLI available inside your project environment.
 
 ## Installation
 
@@ -20,28 +20,14 @@ After installation, make sure to commit the `.ddev` directory to version control
 
 ## Usage
 
-| Command | Description |
-| ------- | ----------- |
-| `ddev describe` | View service status and used ports for Microsoft Apm |
-| `ddev logs -s microsoft-apm` | Check Microsoft Apm logs |
-
-## Advanced Customization
-
-To change the Docker image:
-
 ```bash
-ddev dotenv set .ddev/.env.microsoft-apm --microsoft-apm-docker-image="ddev/ddev-utilities:latest"
-ddev add-on get frega/ddev-microsoft-apm
-ddev restart
+ddev apm --help
+ddev apm install
 ```
 
-Make sure to commit the `.ddev/.env.microsoft-apm` file to version control.
-
-All customization options (use with caution):
-
-| Variable | Flag | Default |
-| -------- | ---- | ------- |
-| `MICROSOFT_APM_DOCKER_IMAGE` | `--microsoft-apm-docker-image` | `ddev/ddev-utilities:latest` |
+| Command | Description |
+| ------- | ----------- |
+| `ddev apm [args]` | Run Microsoft APM inside the web container |
 
 ## Credits
 

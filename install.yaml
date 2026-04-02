@@ -1,6 +1,7 @@
 name: microsoft-apm
 
 project_files:
-  - docker-compose.microsoft-apm.yaml
+  - web-build/Dockerfile.microsoft-apm
+  - commands/web/apm
 
 ddev_version_constraint: '>= v1.24.3'

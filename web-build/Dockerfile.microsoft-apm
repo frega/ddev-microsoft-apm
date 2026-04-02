@@ -1,0 +1,4 @@
+ARG BASE_IMAGE
+FROM $BASE_IMAGE
+
+RUN curl -sSL https://aka.ms/apm-unix | sh

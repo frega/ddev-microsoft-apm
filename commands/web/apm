@@ -1,0 +1,7 @@
+#!/bin/bash
+
+## Description: Run Microsoft APM inside the web container
+## Usage: apm [flags] [args]
+## Example: "ddev apm --help"
+
+apm "$@"
